@@ -1,0 +1,15 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office lock and temporary files
+~$*
+*.tmp
+.~lock.*#
+
+# Editor and tool folders
+.vscode/
+.idea/
+__pycache__/
+.venv/
